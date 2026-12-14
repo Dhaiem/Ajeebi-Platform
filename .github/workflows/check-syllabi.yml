@@ -1,0 +1,85 @@
+name: Check Syllabus Links
+
+on:
+  schedule:
+    # Runs automatically twice a year before Spring (Jan 15) and Fall (Aug 15) registration
+    - cron: '0 6 15 1,8 *'
+  push:
+    paths:
+      - 'syllabi.json'
+  workflow_dispatch:
+
+jobs:
+  verify-links:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Use Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Verify every syllabus link in syllabi.json
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+
+          const raw = fs.readFileSync('syllabi.json', 'utf8');
+          const data = JSON.parse(raw);
+          const courses = data && typeof data.courses === 'object' ? data.courses : data;
+
+          async function checkUrl(url) {
+            const headers = { 'User-Agent': 'AjeebiPlatform-SyllabusChecker/1.0' };
+            for (const method of ['HEAD', 'GET']) {
+              try {
+                const controller = new AbortController();
+                const timer = setTimeout(() => controller.abort(), 15000);
+                const res = await fetch(url, { method, redirect: 'follow', headers, signal: controller.signal });
+                clearTimeout(timer);
+                if (res.ok) return { ok: true, status: res.status };
+                if (method === 'HEAD' && (res.status === 405 || res.status === 403 || res.status === 400)) continue;
+                return { ok: false, status: res.status };
+              } catch (err) {
+                if (method === 'HEAD') continue;
+                return { ok: false, status: err.name === 'AbortError' ? 'TIMEOUT' : err.message };
+              }
+            }
+            return { ok: false, status: 'FAILED' };
+          }
+
+          (async () => {
+            const entries = Object.entries(courses).filter(([k]) => k.includes('|'));
+            const broken = [];
+            const lines = ['### Syllabus Link Check', '', '| Course | Status | URL |', '| :--- | :--- | :--- |'];
+
+            for (const [key, value] of entries) {
+              const url = typeof value === 'string' ? value.trim() : String(value?.url || '').trim();
+              if (!/^https?:\/\//i.test(url)) {
+                broken.push({ key, url, status: 'INVALID_URL' });
+                lines.push(`| \`${key}\` | ❌ INVALID_URL | ${url} |`);
+                continue;
+              }
+              const result = await checkUrl(url);
+              if (result.ok) {
+                lines.push(`| \`${key}\` | ✅ ${result.status} | ${url} |`);
+              } else {
+                broken.push({ key, url, status: result.status });
+                lines.push(`| \`${key}\` | ❌ ${result.status} | ${url} |`);
+              }
+            }
+
+            const summary = lines.join('\n') + '\n';
+            console.log(summary);
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary);
+            }
+
+            if (broken.length > 0) {
+              console.error(`Found ${broken.length} broken syllabus link(s).`);
+              process.exit(1);
+            }
+            console.log(`All ${entries.length} syllabus link(s) are healthy.`);
+          })();
+          EOF
