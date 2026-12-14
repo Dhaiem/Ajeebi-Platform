@@ -1,0 +1,10 @@
+{
+  "_howToUse": "Add verified direct syllabus PDF links under 'courses' using 'domain|COURSE CODE' (e.g. 'berkeley.edu|MATH 53' or 'kfupm.edu.sa|MATH 201'). You can use either a plain URL string or an object { url, term }. Courses not listed here automatically open the university's official syllabus or course page.",
+  "updated": "2026-12-15",
+  "courses": {
+    "berkeley.edu|MATH 53": {
+      "url": "https://tbp.studentorg.berkeley.edu/syllabi/1160/download/",
+      "term": "Summer 2019"
+    }
+  }
+}
