@@ -1028,25 +1028,32 @@ function kfupmSyllabusInfo(r){
  return {url:fallback,hint:'Official KFUPM course page & outline for '+spaced+'.',direct:false,spaced};
 }
 function kfupmSyllabusURL(r){return kfupmSyllabusInfo(r).url}
+function cleanCatalogCode(code,domain){
+ let q=String(code||'').trim().toUpperCase().replace(/\s*\([^)]*\)/g,'').split('/')[0].trim();
+ q=q.replace(/^([A-Z &]+?)(\d)/,'$1 $2').replace(/\s+/g,' ');
+ if(domain==='mines.edu')return q.replace(/\s+/g,'');
+ return q;
+}
 function courseLookup(r){
  const p=BYHOST[r.v[4]],code=hostCode(r),hit=getDirectSyllabus(p.domain,code);
  if(hit)return {url:hit.url,label:'Course syllabus · '+code,hint:'Direct syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+code+'.',domain:p.domain,code,direct:true};
  const guide=typeof guideFor==='function'?guideFor(r):null;
- const catalogs={'utexas.edu':'https://catalog.utexas.edu/search/?P=','mines.edu':'https://catalog.mines.edu/search/?P=','gatech.edu':'https://catalog.gatech.edu/search/?P=','lehigh.edu':'https://catalog.lehigh.edu/search/?P=','upenn.edu':'https://catalog.upenn.edu/search/?P=','tamu.edu':'https://catalog.tamu.edu/search/?P=','wisc.edu':'https://guide.wisc.edu/search/?P=','cornell.edu':'https://courses.cornell.edu/search/?P='};
+ const qCode=cleanCatalogCode(code,p.domain);
+ const catalogs={'utexas.edu':'https://catalog.utexas.edu/search/?P=','mines.edu':'https://catalog.mines.edu/search/?P=','gatech.edu':'https://catalog.gatech.edu/search/?P=','lehigh.edu':'https://catalog.lehigh.edu/search/?P=','upenn.edu':'https://catalog.upenn.edu/search/?P=','tamu.edu':'https://catalog.tamu.edu/search/?P=','wisc.edu':'https://guide.wisc.edu/search/?P=','cornell.edu':'https://courses.cornell.edu/search_advanced.php?cat_oid=60&search_term='};
  let fallback='',hint='Official syllabus & course page for '+code+' on '+p.domain+'.';
  if(p.domain==='uh.edu'){
-  fallback=/^ACCT\s/.test(code)?'https://www.bauer.uh.edu/departments/accy/undergraduate/bba/course-descriptions.php#:~:text='+encodeURIComponent(code):'https://uh.simplesyllabus.com/';
+  fallback=/^ACCT\s/.test(qCode)?'https://www.bauer.uh.edu/departments/accy/undergraduate/bba/course-descriptions.php#:~:text='+encodeURIComponent(qCode):'https://uh.simplesyllabus.com/';
   hint='Official University of Houston syllabus library for '+code+'.';
  }else if(p.domain==='hkust.edu.hk'){
-  const m=code.match(/^([A-Z]+)/),now=new Date(),ay=now.getMonth()>=6?now.getFullYear():now.getFullYear()-1,ayStr=ay+'-'+String((ay+1)%100).padStart(2,'0');
+  const m=qCode.match(/^([A-Z]+)/),now=new Date(),ay=now.getMonth()>=6?now.getFullYear():now.getFullYear()-1,ayStr=ay+'-'+String((ay+1)%100).padStart(2,'0');
   fallback=m?'https://prog-crs.hkust.edu.hk/ugcourse/'+ayStr+'/'+encodeURIComponent(m[1]):p.catalog;
   hint='Official HKUST course catalog & syllabus outline for '+code+'.';
  }else if(guide?.source){
   fallback=guide.source;
  }else if(catalogs[p.domain]){
-  fallback=catalogs[p.domain]+encodeURIComponent(code);
+  fallback=catalogs[p.domain]+encodeURIComponent(qCode);
  }else if(p.domain==='berkeley.edu'){
-  const parts=code.match(/^([A-Z][A-Z &]{0,17}?)\s*([A-Z]?\d+[A-Z]?)$/);
+  const parts=qCode.match(/^([A-Z][A-Z &]{0,17}?)\s*([A-Z]?\d+[A-Z]?)$/);
   fallback=parts?berkeleyCourse(parts[1].trim(),parts[2]):p.catalog;
  }else{
   const l=sectionLookup(r);
