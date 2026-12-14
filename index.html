@@ -550,7 +550,29 @@ html[data-theme=dark] :is(.meetingrow,.meetingcreditfields,.planitemfields,.plan
 </style><style id="degree-plan-ui">
 .degree-requirement-filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}.degree-requirement-filters .chip{min-height:38px;white-space:normal}.degree-pill{display:inline-flex;align-items:center;align-self:flex-start;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700;line-height:1.4;max-width:100%;white-space:normal}.degree-major{background:#E8F2EC;color:#0B3B2C}.degree-degree{background:#FDF6E7;color:#8C6A1B}.degree-general{background:#EEF3F8;color:#2D587B}.degree-reason{display:block!important;color:#718096!important;font-size:11px!important;line-height:1.6;margin:6px 0 9px;overflow-wrap:anywhere}
 html[data-theme="dark"] .degree-major{background:#233e31;color:#c5e9d2}html[data-theme="dark"] .degree-degree{background:#3c3422;color:#ead08b}html[data-theme="dark"] .degree-general{background:#263b4b;color:#bed7eb}html[data-theme="dark"] .degree-reason{color:#aab7c6!important}
-</style><style id="elective-classification-ui">.degree-elective{background:#F1EAF8;color:#654181}html[data-theme="dark"] .degree-elective{background:#3b2c49;color:#dfc6f4}</style></head>
+</style><style id="elective-classification-ui">.degree-elective{background:#F1EAF8;color:#654181}html[data-theme="dark"] .degree-elective{background:#3b2c49;color:#dfc6f4}</style><style id="host-course-navigation">
+details.host-brief,html[data-theme=dark] details.host-brief{min-width:0;max-width:100%;font-size:11px;line-height:1.55;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:0!important;margin:0!important}
+details.host-brief:hover{transform:none!important;border-color:transparent!important;box-shadow:none!important}
+details.host-brief>summary,html[data-theme=dark] details.host-brief>summary{cursor:pointer;list-style:none;display:inline-flex!important;align-items:center;gap:5px;padding:0!important;margin:0!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-size:11px;font-weight:500;line-height:1.5;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+details.host-brief>summary::-webkit-details-marker{display:none}
+details.host-brief>summary::before{content:none!important;display:none!important}
+details.host-brief>summary:hover{color:#997b21}
+details.host-brief[open]>p{margin:6px 0 4px!important;padding:8px 10px;background:var(--soft);border:1px solid var(--line);border-radius:7px;font-size:11px;line-height:1.55;color:var(--green)}
+details.host-brief[open]>small{display:block;margin:4px 0 0!important;font-size:10px;color:var(--muted)}
+.host-course-links{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:9px;min-width:0;max-width:100%}
+.host-course-links .coursecheck{display:inline-flex;gap:5px;align-items:center;max-width:100%;white-space:normal;font-size:11px;line-height:1.5;color:var(--green);overflow-wrap:anywhere;text-align:left}
+.host-course-links .coursecheck svg{flex:none}.host-course-links .section-search-help{flex:auto;margin:0;line-height:1.5;font-size:10px;color:var(--muted)}
+.host-course-links a:focus-visible,details.host-brief>summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.plannerhint{flex-wrap:wrap;gap:8px 10px}
+.plannerhint-copy{display:inline-flex;align-items:center;flex-wrap:wrap;gap:6px 8px;min-width:0}
+.plannerhint-sep{opacity:.55}
+.quickterm-wrap{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:5px;margin:0!important;font-size:10px;font-weight:600;color:inherit}
+.plannerhint select.quickterm-select{width:auto!important;min-width:0;max-width:100%;height:30px;padding:0 24px 0 10px;border:1px solid #cfd8c4;border-radius:7px;background:#fff;color:var(--green);font-size:11px;font-weight:650;line-height:1.2;cursor:pointer}
+.plannerhint select.quickterm-select:hover,.plannerhint select.quickterm-select:focus-visible{border-color:var(--gold)}
+html[data-theme=dark] .plannerhint select.quickterm-select{background:#1c231f!important;color:var(--green)!important;border-color:#5a675b!important}
+html[data-theme=dark] .plannerhint select.quickterm-select:hover{border-color:var(--gold)!important}
+@media(max-width:767px){.host-course-links .coursecheck,details.host-brief>summary{min-height:36px;font-size:13px}.host-course-links .section-search-help{font-size:12px}.plannerhint select.quickterm-select{height:36px;font-size:14px;padding:0 26px 0 10px}.plannerhint-tail{flex-basis:100%}}
+</style></head>
 <body><a class="skip" href="#explorer">Skip to course explorer</a>
 <header class="navbar"><div class="navinner"><a class="studio" href="#home" aria-label="عبدالرحمن عجيبي — Ajeebi Platform"><img class="ownerlogo" id="kfupmlogo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI4IDI1IDcyIDExMCI+PGcgZmlsbD0iIzBCNEIzQiI+PHBvbHlnb24gcG9pbnRzPSI4MSw4NSA4Miw3MiA4Myw2OSA4NSw2OSA4Nyw3MSA4Nyw3OCA4Niw4NCA4NSw4OSA4Miw4OSA4MSw4OCIvPjxwb2x5Z29uIHBvaW50cz0iNDgsMzMgNTksMzEgNjAsMzEgNjAsNTggNTgsNTkgNTMsNjAgNTIsNjAgNTEsNTkgNTAsNTUgNDksNDcgNDgsMzYiLz48cG9seWdvbiBwb2ludHM9IjY4LDMxIDcwLDMxIDgwLDMzIDgwLDM5IDc5LDQ5IDc4LDU2IDc3LDYwIDc1LDYwIDcwLDU5IDY4LDU4Ii8+PHBvbHlnb24gcG9pbnRzPSI4Myw2MSA4NSw0NiA4NiwzOSA4NywzNiA5Myw0MCA5Myw0NiA5MCw2MCA4OSw2NCA4OCw2NSA4NSw2MyIvPjxwb2x5Z29uIHBvaW50cz0iNTIsNjYgNjEsNjYgNjEsODYgNTcsODcgNTQsODcgNTMsODYgNTIsODEiLz48cG9seWdvbiBwb2ludHM9IjM1LDQwIDQxLDM2IDQyLDM4IDQzLDQ0IDQ1LDYxIDQzLDYzIDQwLDY1IDM5LDY0IDM2LDUwIDM1LDQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI0NiwxMTcgNDgsMTE3IDQ5LDExOCA0OSwxMzAgNDgsMTMxIDQ2LDEzMSIvPjxwb2x5Z29uIHBvaW50cz0iNTQsMTE3IDU5LDExNiA2MCwxMTYgNjEsMTE3IDYxLDEzMCA2MCwxMzEgNTQsMTMxIi8+PHBvbHlnb24gcG9pbnRzPSI1Myw5NCA1NCw5MyA2MSw5MyA2MSwxMTAgNTksMTExIDU0LDExMSA1Myw5NyIvPjxwb2x5Z29uIHBvaW50cz0iNjcsOTMgNzQsOTMgNzUsOTQgNzUsMTAxIDc0LDExMSA2OCwxMTEgNjcsMTEwIi8+PHBvbHlnb24gcG9pbnRzPSI2Nyw3NyA2OCw2NSA3Niw2NiA3Niw4MyA3NSw4NyA3MSw4NyA2Nyw4NiIvPjxwb2x5Z29uIHBvaW50cz0iNDEsNzEgNDMsNjkgNDYsNjkgNDcsODMgNDcsODggNDYsODkgNDMsODkgNDEsNzciLz48cG9seWdvbiBwb2ludHM9IjQ0LDk2IDQ1LDk1IDQ3LDk0IDQ4LDk2IDQ4LDExMSA0NywxMTIgNDYsMTEyIDQ1LDExMSA0NCwxMDIiLz48cG9seWdvbiBwb2ludHM9IjY3LDExNyA2OCwxMTYgNjksMTE2IDc0LDExNyA3NCwxMzEgNjgsMTMxIDY3LDEzMCIvPjxwb2x5Z29uIHBvaW50cz0iODAsOTggODEsOTUgODMsOTUgODQsOTYgODQsMTAzIDgzLDExMSA4MiwxMTIgODEsMTEyIDgwLDExMSIvPjxwb2x5Z29uIHBvaW50cz0iODAsMTE3IDgyLDExNyA4MiwxMzEgODAsMTMxIi8+PC9nPjwvc3ZnPg==" alt="KFUPM emblem" width="34" height="40"><span class="ownerbrand"><b>Ajeebi <span>Platform</span><i class="brand-period" aria-hidden="true"></i></b></span></a><nav aria-label="Main navigation"><a href="#explorer" class="active">Find courses</a><a href="#planner">My course plan</a><a href="#destinations">Universities</a><a href="#timetable">Timetable</a></nav><div class="header-actions"><button id="themeToggle" class="theme-toggle" aria-label="Switch color theme"></button><button id="themeAuto" class="theme-auto" title="Follow local time">Auto</button><div class="navplanwrap"><button class="navplan" id="navplan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 10h16m-12 5 2 2 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>My plan <span id="navplancount">0</span></button><div id="planpreview" class="planpreview" role="region" aria-label="My selected courses" hidden></div></div></div></div></header>
 <main id="home"><div class="breadcrumb"><span>Ajeebi Platform <span aria-hidden="true"> / </span> Exchange analytics</span><span class="sourcepill"><i></i> Workbook-powered insights</span></div>
@@ -706,8 +728,8 @@ function createCourseSearch(query){
 function courseSearchMatch(record,query){return createCourseSearch(query)(record)}
 function courseLevel(code){const match=String(code||'').match(/^\s*[A-Za-z]+[\s-]*(\d+)/);return match?Number(match[1]):0}
 function render(){renderRequirementChips();const q=S.query.toLocaleLowerCase().trim(),matchesSearch=S.major&&S.queryMode==='degree-plan'?()=>true:createCourseSearch(q);filtered=R.filter(r=>degreeScopeMatch(r)&&degreeRequirementMatch(r)&&(!S.level||courseLevel(r.v[2])>=Number(S.level))&&(!S.host||r.v[4]===S.host)&&(!S.status||(S.status==='Approved'?r.v[7]!=='Not Equivalent':r.v[7]===S.status))&&(!S.update||updateKind(r.v[9])===S.update)&&matchesSearch(r)&&plannerFilterMatch(r));const pages=Math.max(1,Math.ceil(filtered.length/S.size));S.page=Math.max(0,Math.min(S.page,pages-1));shown=filtered.slice(S.page*S.size,(S.page+1)*S.size);
-$('coursebody').innerHTML=shown.map(r=>`<tr><td><strong>${escapeHTML(r.v[2])}</strong>${degreeReason(r)}${escapeHTML(r.v[3])}<small>${escapeHTML(r.v[1])}</small></td><td>${escapeHTML(r.v[4])}<small>${escapeHTML(r.sheet.trim())}</small></td><td><strong>${escapeHTML(r.v[5])}</strong>${escapeHTML(r.v[6])}</td><td><div class="mapping-status-stack">${statusBadge(r)}${degreeBadge(r)}${updateBadge(r)}</div></td><td class="notecell">${notePreview(r,110)}<button class="detailbutton" data-details="${r.id}">View full mapping <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></button></td></tr>`).join('');
-$('mobilecourses').innerHTML=shown.map(r=>`<article class="coursecard"><div class="coursecardhead"><strong>${escapeHTML(r.v[2])}</strong></div>${degreeReason(r)}<h3>${escapeHTML(r.v[3])}</h3><p class="coursemajor">${escapeHTML(r.v[1])}</p><div class="coursepath"><small>PARTNER UNIVERSITY</small><p>${escapeHTML(r.v[4])}</p><b>${escapeHTML(r.v[5])}</b><p>${escapeHTML(r.v[6])}</p></div><div class="mobiledecision mapping-status-stack">${statusBadge(r)}${degreeBadge(r)}${updateBadge(r)}</div><p class="notetext">${notePreview(r,155)}</p><button class="detailbutton" data-details="${r.id}">Course details & requirements <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></button></article>`).join('');
+$('coursebody').innerHTML=shown.map(r=>`<tr><td><strong>${escapeHTML(r.v[2])}</strong>${degreeReason(r)}${escapeHTML(r.v[3])}<small>${escapeHTML(r.v[1])}</small></td><td>${escapeHTML(r.v[4])}<small>${escapeHTML(r.sheet.trim())}</small></td><td><strong>${escapeHTML(r.v[5])}</strong>${escapeHTML(r.v[6])}</td><td><div class="mapping-status-stack">${statusBadge(r)}${degreeBadge(r)}${updateBadge(r)}</div></td><td class="notecell">${notePreview(r,110)}</td></tr>`).join('');
+$('mobilecourses').innerHTML=shown.map(r=>`<article class="coursecard"><div class="coursecardhead"><strong>${escapeHTML(r.v[2])}</strong></div>${degreeReason(r)}<h3>${escapeHTML(r.v[3])}</h3><p class="coursemajor">${escapeHTML(r.v[1])}</p><div class="coursepath"><small>PARTNER UNIVERSITY</small><p>${escapeHTML(r.v[4])}</p><b>${escapeHTML(r.v[5])}</b><p>${escapeHTML(r.v[6])}</p></div><div class="mobiledecision mapping-status-stack">${statusBadge(r)}${degreeBadge(r)}${updateBadge(r)}</div><p class="notetext">${notePreview(r,155)}</p></article>`).join('');
 $('empty').hidden=filtered.length>0;document.querySelector('.tablecontainer').hidden=filtered.length===0;$('mobilecourses').hidden=filtered.length===0;$('resultcount').textContent=`${filtered.length} matching mappings${filtered.length?' · '+(S.page*S.size+1)+'–'+Math.min((S.page+1)*S.size,filtered.length):''}`;$('pagecount').textContent=`${S.page+1} / ${pages}`;$('prev').disabled=S.page===0;$('next').disabled=S.page>=pages-1;$('export').disabled=!filtered.length;
 $('activefilters').innerHTML=['college','major','host','status','level','requirement','update','query'].filter(key=>S[key]&&(key!=='query'||S.queryMode!=='degree-plan')).map(key=>`<button class="filtertag" data-clear="${key}" aria-label="Remove ${key} filter: ${escapeHTML(S[key])}">${escapeHTML(activeFilterLabel(key))} ×</button>`).join('');renderRecommendationSelection()}
 function activeFilterLabel(key){
@@ -811,7 +833,7 @@ setOptions('rankmajor',majors,'Select a major');$('rankmajor').value=majors.incl
 const PARTNERS=[{"name":"Arizona State University (ASU)","short":"ASU","domain":"asu.edu","country":"United States","catalog":"https://www.asu.edu/catalog","register":"https://my.asu.edu/","guide":"https://goglobal.asu.edu/international/academic-info"},{"name":"Colorado School of Mines (CSM)","short":"Mines","domain":"mines.edu","country":"United States","catalog":"https://registrar.mines.edu/course-schedule-availability/","register":"https://registrar.mines.edu/registration-information/"},{"name":"Cornell University","short":"Cornell","domain":"cornell.edu","country":"United States","catalog":"https://classes.cornell.edu/","register":"https://registrar.cornell.edu/students/enrollment"},{"name":"Georgia Institute of Technology (GT)","short":"Georgia Tech","domain":"gatech.edu","country":"United States","catalog":"https://registrar.gatech.edu/academic-scheduling/schedule-of-classes","register":"https://oscar.bcdc.gatech.edu/"},{"name":"Hong Kong University of Science and Technology (HKUST)","short":"HKUST","domain":"hkust.edu.hk","country":"Hong Kong","catalog":"https://registry.hkust.edu.hk/resource-library/courses-enrollment","register":"https://registry.hkust.edu.hk/resource-library/course-registration-undergraduate-studies-ug"},{"name":"KAIST","short":"KAIST","domain":"kaist.ac.kr","country":"South Korea","catalog":"https://sugang.kaist.ac.kr/","register":"https://sugang.kaist.ac.kr/"},{"name":"Lehigh University","short":"Lehigh","domain":"lehigh.edu","country":"United States","catalog":"https://registrar.lehigh.edu/content/class-search","register":"https://registrar.lehigh.edu/content/current-students/registration"},{"name":"Nanyang Technological University (NTU)","short":"NTU","domain":"ntu.edu.sg","country":"Singapore","catalog":"https://wis.ntu.edu.sg/pls/webexe/EXPT_COURSE_LOGIN.Login","register":"https://wis.ntu.edu.sg/pls/webexe/EXPT_COURSE_LOGIN.Login"},{"name":"Texas A&M University (TAMU)","short":"Texas A&M","domain":"tamu.edu","country":"United States","catalog":"https://registrar.tamu.edu/registration-scheduling-and-analytics/index.html","register":"https://registrar.tamu.edu/registration-scheduling-and-analytics/index.html"},{"name":"The Hong Kong Polytechnic University (PolyU)","short":"PolyU","domain":"polyu.edu.hk","country":"Hong Kong","catalog":"https://estudent.polyu.edu.hk/e-public/subject-search/","register":"https://www.polyu.edu.hk/geo/exchange-and-study-abroad/incoming-students/incoming-exchange/?sc_lang=en"},{"name":"University of California, Berkeley (UCB)","short":"UC Berkeley","domain":"berkeley.edu","country":"United States","catalog":"https://classes.berkeley.edu/","register":"https://registrar.berkeley.edu/enrollment/how-to-enroll-in-classes/"},{"name":"University of Florida (UF)","short":"Florida","domain":"ufl.edu","country":"United States","catalog":"https://registrar.ufl.edu/registration/","register":"https://registrar.ufl.edu/registration/"},{"name":"University of Glasgow","short":"Glasgow","domain":"gla.ac.uk","country":"United Kingdom","catalog":"https://www.gla.ac.uk/coursecatalogue/search/","register":"https://www.gla.ac.uk/study/visiting/studyabroadexchange/studyabroadprogramme/coursecatalogue/"},{"name":"University of Houston (UH)","short":"Houston","domain":"uh.edu","country":"United States","catalog":"https://www.uh.edu/one-stop/courses-enrollment/class-schedule/","register":"https://www.uh.edu/one-stop/courses-enrollment/"},{"name":"University of Notre Dame","short":"Notre Dame","domain":"nd.edu","country":"United States","catalog":"https://catalog.nd.edu/course-search/","register":"https://registrar.nd.edu/enrollment-registration/registration/"},{"name":"University of Oklahoma (OU/UO)","short":"Oklahoma","domain":"ou.edu","country":"United States","catalog":"https://classnav.ou.edu/","register":"https://www.ou.edu/registrar/enrollment-services/enroll"},{"name":"University of Pennsylvania (UPenn)","short":"UPenn","domain":"upenn.edu","country":"United States","catalog":"https://courses.upenn.edu/","register":"https://courses.upenn.edu/"},{"name":"University of Southampton","short":"Southampton","domain":"southampton.ac.uk","country":"United Kingdom","catalog":"https://www.southampton.ac.uk/courses/exchanges/come-to-southampton.page","register":"https://www.southampton.ac.uk/courses/exchanges/come-to-southampton.page","catalogLabel":"Exchange course guidance"},{"name":"The University of Texas at Austin (UT)","short":"UT Austin","domain":"utexas.edu","country":"United States","catalog":"https://catalog.utexas.edu/","register":"https://registrar.utexas.edu/schedules"},{"name":"University of Tulsa","short":"Tulsa","domain":"utulsa.edu","country":"United States","catalog":"https://utulsa.edu/academics/academic-calendar/schedule-of-courses/","register":"https://utulsa.edu/about/offices/registrar/"},{"name":"University of Wisconsin–Madison (WISC)","short":"UW–Madison","domain":"wisc.edu","country":"United States","catalog":"https://enroll.wisc.edu/","register":"https://registrar.wisc.edu/course-search-enroll/"}],BYHOST=Object.fromEntries(PARTNERS.map(p=>[p.name,p])),STOREKEY='ajeebi.exchange.planner.v1',STATUSES=['Not checked','Available','Waitlist','Full','Not offered','Permission required'];
 const recordKey=r=>r.sheet+'::'+r.row,RECORDS=Object.fromEntries(R.map(r=>[recordKey(r),r]));
 var plannerReady=false;
-let persistOK=true,toastTimer=null;const upcoming='271 · Fall 2027';
+let persistOK=true,toastTimer=null;const upcoming=exchangeTerms()[0].label;
 const P={host:PARTNERS[0].name,term:upcoming,plans:{},checks:{},scheduleSettings:{},termsVersion:1};
 function planKey(host=P.host,term=P.term){return JSON.stringify([host,term])}
 function validEntry(e,host){if(!e||!RECORDS[e.key]||RECORDS[e.key].v[7]==='Not Equivalent'||RECORDS[e.key].v[4]!==host)return null;return {key:e.key,...normalizedStudentFields(e),availability:STATUSES.includes(e.availability)?e.availability:'Not checked',priority:e.priority==='Backup'?'Backup':'Primary',notes:typeof e.notes==='string'?e.notes.slice(0,500):'',meetings:normalizeMeetings(e.meetings),enrolled:e.enrolled===true,section:typeof e.section==='string'?e.section.slice(0,80):'',courseURL:safeCourseURL(e.courseURL),checkedAt:typeof e.checkedAt==='string'&&/^\d{4}-\d\d-\d\dT/.test(e.checkedAt)&&!isNaN(Date.parse(e.checkedAt))?e.checkedAt:''}}
@@ -843,7 +865,7 @@ function currentCampusURL(raw){try{const u=new URL(raw);return u.hostname==='map
 function officialLink(url,label,extra=''){url=currentCampusURL(url);return `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer" ${extra}>${label} <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>`}
 function courseAction(r){const p=BYHOST[r.v[4]],saved=!!savedEntry(r);return `<div class="courseactions"><button class="savecourse" data-save-course="${r.id}" aria-pressed="${saved}">${saved?'✓ Saved to plan':'+ Add to plan'}</button>${officialLink(p.catalog,'Check availability','class="cataloglink"')}</div>`}
 function plannerFilterMatch(r){if(!plannerReady)return true;const entry=savedEntry(r);return (!S.onlySaved||!!entry)&&(!S.availability||(entry?.availability||'Not checked')===S.availability)}
-function decorateCourses(){const rows=$('coursebody').querySelectorAll('tr');rows.forEach((tr,i)=>{const r=shown[i];if(!r)return;const cells=tr.querySelectorAll('td');cells[1].innerHTML=`<div class="hostidentity">${logo(r.v[4])}<span>${escapeHTML(r.v[4])}</span></div><small>${escapeHTML(r.sheet.trim())}</small>`;cells[4].insertAdjacentHTML('beforeend',courseAction(r))});$('mobilecourses').querySelectorAll('.coursecard').forEach((card,i)=>{const r=shown[i];if(!r)return;const path=card.querySelector('.coursepath');path.innerHTML=`<small>PARTNER UNIVERSITY</small><div class="hostidentity">${logo(r.v[4])}<span>${escapeHTML(r.v[4])}</span></div><b>${escapeHTML(r.v[5])}</b><p>${escapeHTML(r.v[6])}</p>`;card.insertAdjacentHTML('beforeend',courseAction(r))});if(S.onlySaved)$('activefilters').insertAdjacentHTML('beforeend','<button class="filtertag" data-clear-plan-filter="saved">Saved courses ×</button>');if(S.availability)$('activefilters').insertAdjacentHTML('beforeend',`<button class="filtertag" data-clear-plan-filter="availability">My check: ${escapeHTML(S.availability)} ×</button>`);$('plannerhint').innerHTML=`<span>Planning for <b>${escapeHTML(BYHOST[P.host].short)}</b> · ${escapeHTML(P.term)}. Add course matches to a saved course plan.</span><button class="textbutton" data-open-plan>Open my plan →</button>`;updatePlanCounts()}
+function decorateCourses(){const rows=$('coursebody').querySelectorAll('tr');rows.forEach((tr,i)=>{const r=shown[i];if(!r)return;const cells=tr.querySelectorAll('td');cells[1].innerHTML=`<div class="hostidentity">${logo(r.v[4])}<span>${escapeHTML(r.v[4])}</span></div><small>${escapeHTML(r.sheet.trim())}</small>`;cells[4].insertAdjacentHTML('beforeend',courseAction(r,false))});$('mobilecourses').querySelectorAll('.coursecard').forEach((card,i)=>{const r=shown[i];if(!r)return;const path=card.querySelector('.coursepath');path.innerHTML=`<small>PARTNER UNIVERSITY</small><div class="hostidentity">${logo(r.v[4])}<span>${escapeHTML(r.v[4])}</span></div><b>${escapeHTML(r.v[5])}</b><p>${escapeHTML(r.v[6])}</p>`;card.insertAdjacentHTML('beforeend',courseAction(r,false))});if(S.onlySaved)$('activefilters').insertAdjacentHTML('beforeend','<button class="filtertag" data-clear-plan-filter="saved">Saved courses ×</button>');if(S.availability)$('activefilters').insertAdjacentHTML('beforeend',`<button class="filtertag" data-clear-plan-filter="availability">My check: ${escapeHTML(S.availability)} ×</button>`);const hintHost=P.universityUnselected&&!entries().length?'your exchange':BYHOST[P.host].short,termOpts=termOptionsHTML();$('plannerhint').innerHTML=`<span class="plannerhint-copy"><span>Planning for <b>${escapeHTML(hintHost)}</b></span><span class="plannerhint-sep" aria-hidden="true">·</span><label class="quickterm-wrap"><span class="sr-only">Exchange term</span><select id="quickterm" class="quickterm-select" aria-label="Exchange term">${termOpts.html}</select></label><span class="plannerhint-tail">Add course matches to a saved course plan.</span></span><button class="textbutton" data-open-plan>Open my plan →</button>`;$('quickterm').value=termOpts.current;if(!$('plannerhint').dataset.termBound){$('plannerhint').dataset.termBound='1';$('plannerhint').addEventListener('change',e=>{if(e.target&&e.target.id==='quickterm')selectExchangeTerm(e.target.value)})}updatePlanCounts()}
 const originalRender=render;render=function(){originalRender();if(plannerReady)decorateCourses()};
 const originalRankings=rankings;rankings=function(){originalRankings();$('rankcards').querySelectorAll('.rankcard').forEach(card=>card.insertAdjacentHTML('afterbegin',logo(card.dataset.rankHost)));$('ranklist').querySelectorAll('.rankrow').forEach(row=>{const name=row.querySelector('.univ');name.innerHTML=`<span class="hostidentity">${logo(row.dataset.rankHost)}<span>${escapeHTML(row.dataset.rankHost)}</span></span>`})};
 const originalReset=reset;reset=function(){S.onlySaved=false;S.availability='';$('savedonly').checked=false;$('availabilityfilter').value='';originalReset()};
@@ -874,9 +896,11 @@ document.addEventListener('error',e=>{if(e.target.matches?.('.unilogo img')&&!e.
 setOptions('planhost',hosts,'Choose university',P.host);renderTermOptions();S.onlySaved=false;S.availability='';plannerReady=true;$('reset').onclick=()=>reset();$('emptyreset').onclick=()=>reset();renderPlanner();render();rankings();destinationCards();persist();
 
 /* Schedule times and registration status are supplied by the student. */
-function exchangeTerms(){return [{code:'262',season:'Spring',year:2027},{code:'271',season:'Fall',year:2027},{code:'272',season:'Spring',year:2028},{code:'281',season:'Fall',year:2028},{code:'282',season:'Spring',year:2029},{code:'291',season:'Fall',year:2029},{code:'292',season:'Spring',year:2030}].map(t=>({...t,label:`${t.code} · ${t.season} ${t.year}`}))}
-function normalizeTermLabel(value){let s=String(value||'').trim();const match=exchangeTerms().find(t=>t.code===s||t.label===s||`${t.season} ${t.year}`===s);return match?match.label:s}
-function renderTermOptions(){const current=normalizeTermLabel(P.term),standard=exchangeTerms().map(t=>t.label),legacy=[...new Set(Object.keys(P.plans).map(k=>{try{return JSON.parse(k)[1]}catch{return ''}}).filter(t=>t&&!standard.includes(t)))];if(current&&!standard.includes(current)&&!legacy.includes(current))legacy.push(current);$('planterm').innerHTML=standard.map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)}</option>`).join('')+(legacy.length?'<optgroup label="Earlier saved plans">'+legacy.map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)}</option>`).join('')+'</optgroup>':'');P.term=current;$('planterm').value=P.term}
+function exchangeTerms(refDate=new Date()){const y=refDate.getFullYear(),m=refDate.getMonth();let season=m<=4?'Fall':'Spring',calYear=m<=4?y:y+1;const out=[];for(let i=0;i<7;i++){const acadStart=season==='Fall'?calYear:calYear-1,code=String(acadStart%100).padStart(2,'0')+(season==='Fall'?'1':'2');out.push({code,season,year:calYear,label:`${code} · ${season} ${calYear}`});if(season==='Fall'){season='Spring';calYear++}else{season='Fall'}}return out}
+function normalizeTermLabel(value){let s=String(value||'').trim();const match=exchangeTerms().find(t=>t.code===s||t.label===s||`${t.season} ${t.year}`===s);if(match)return match.label;const cm=s.match(/^(\d{2})([12])$/);if(cm){const ay=2000+Number(cm[1]);return cm[2]==='1'?`${s} · Fall ${ay}`:`${s} · Spring ${ay+1}`}const sm=s.match(/^(Fall|Spring)\s+(20\d\d)$/i);if(sm){const season=sm[1][0].toUpperCase()+sm[1].slice(1).toLowerCase(),yr=Number(sm[2]),ac=season==='Fall'?yr:yr-1,code=String(ac%100).padStart(2,'0')+(season==='Fall'?'1':'2');return `${code} · ${season} ${yr}`}return s}
+function termOptionsHTML(){const current=normalizeTermLabel(P.term),standard=exchangeTerms().map(t=>t.label),savedTerms=Object.keys(P.plans).map(k=>{try{return JSON.parse(k)[1]}catch{return ''}});try{if(workspaceBank&&Array.isArray(workspaceBank.items))workspaceBank.items.forEach(w=>{if(w?.snapshot?.term)savedTerms.push(normalizeTermLabel(w.snapshot.term))})}catch{}const legacy=[...new Set(savedTerms.filter(t=>t&&!standard.includes(t)))];if(current&&!standard.includes(current)&&!legacy.includes(current))legacy.push(current);return {current,html:standard.map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)}</option>`).join('')+(legacy.length?'<optgroup label="Earlier saved plans">'+legacy.map(t=>`<option value="${escapeHTML(t)}">${escapeHTML(t)}</option>`).join('')+'</optgroup>':'')}}
+function renderTermOptions(){const {current,html}=termOptionsHTML();$('planterm').innerHTML=html;P.term=current;$('planterm').value=P.term;const qt=$('quickterm');if(qt){qt.innerHTML=html;qt.value=P.term}const help=$('termhelp'),terms=exchangeTerms();if(help&&terms.length>=3){const falls=terms.filter(t=>t.season==='Fall').slice(0,3).map(t=>t.code).join(' / '),springs=terms.filter(t=>t.season==='Spring').slice(0,3).map(t=>t.code).join(' / ');help.textContent=`${terms[0].code} = ${terms[0].season} ${terms[0].year} · ${falls} = Fall · ${springs} = Spring. Updates automatically each year; each term keeps a separate plan.`}}
+function selectExchangeTerm(value){const t=normalizeTermLabel(value);if(!t||t===P.term)return;if(P.universityUnselected&&!entries().length){P.term=t;persist();if(typeof refreshWorkspace==='function')refreshWorkspace();else{renderPlanner();render()}toast('Switched term to '+P.term);return}try{if(workspaceBank&&Array.isArray(workspaceBank.items)){const existing=workspaceBank.items.find(x=>x.id!==workspaceBank.active&&x?.snapshot?.host===P.host&&normalizeTermLabel(x.snapshot.term)===t);if(existing){switchWorkspace(existing.id);toast('Switched to '+P.term);return}}}catch{}if(typeof changeWorkspaceContext==='function'){const hadCourses=entries().length>0;changeWorkspaceContext(P.host,t);if(!hadCourses)toast('Switched term to '+P.term)}else{P.term=t;$('planview').value='';persist();renderPlanner();render();toast('Switched term to '+P.term)}}
 function validDateString(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&!isNaN(Date.parse(s+'T12:00:00Z'))&&new Date(s+'T12:00:00Z').toISOString().slice(0,10)===s}
 function minutes(t){if(typeof t!=='string'||!/^([01]\d|2[0-3]):[0-5]\d$/.test(t))return NaN;return Number(t.slice(0,2))*60+Number(t.slice(3))}
 function safeCourseURL(s){if(typeof s!=='string')return '';try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password?s.slice(0,1800):''}catch{return ''}}
@@ -899,25 +923,150 @@ function collegeStyle(sheet){return COLLEGES[sheet.trim()]||COLLEGES['General St
 function applyCollegeColors(){document.querySelectorAll('[data-college]').forEach(el=>{if(!el.dataset.college)return;const c=collegeStyle(el.dataset.college);el.style.setProperty('--college',c.color);el.style.setProperty('--college-bg',c.bg);el.style.setProperty('--college-ink',c.ink)});document.querySelectorAll('[data-chart-college]').forEach(el=>{el.querySelector('.fill').style.background=collegeStyle(el.dataset.chartCollege).color});$('coursebody').querySelectorAll('tr').forEach((el,i)=>{if(shown[i]){el.classList.add('collegecourse');el.style.setProperty('--college',collegeStyle(shown[i].sheet).color)}});$('mobilecourses').querySelectorAll('.coursecard').forEach((el,i)=>{if(shown[i])el.style.setProperty('--college',collegeStyle(shown[i].sheet).color)})}
 const renderWithPlanner=render;render=function(){renderWithPlanner();if(scheduleReady)applyCollegeColors()};const chipsBeforeColors=chips;chips=function(){chipsBeforeColors();if(scheduleReady)applyCollegeColors()};
 function termInfo(){const t=exchangeTerms().find(t=>t.label===P.term);if(t)return t;const m=P.term.match(/(Fall|Spring)\s+(20\d\d)/);return m?{season:m[1],year:Number(m[2]),label:P.term}:null}
-function sectionLookup(r){const saved=savedEntry(r),p=BYHOST[r.v[4]],code=r.v[5].trim(),parts=code.match(/^([A-Z][A-Z &]{0,17}?)\s*([A-Z]?\d+[A-Z]?)$/i),term=termInfo();if(saved?.courseURL&&!/(?:google\.com|(?:^|[/.])uta\.edu)/.test(saved.courseURL))return {url:saved.courseURL,label:'Open saved course page',hint:'Your saved course / section link.'};if(parts){const sub=parts[1].trim().toUpperCase(),num=parts[2].toUpperCase();if(p.domain==='asu.edu'){const params=new URLSearchParams({subject:sub,catalogNbr:num,searchType:'all'});if(term)params.set('term','2'+String(term.year).slice(2)+(term.season==='Fall'?'7':'1'));return {url:'https://catalog.apps.asu.edu/catalog/classes/classlist?'+params,label:'Check '+code,hint:'ASU course-specific search for '+P.term+'. A future schedule may not yet be published.'}}
-if(p.domain==='cornell.edu'&&term)return {url:`https://classes.cornell.edu/browse/roster/${term.season==='Fall'?'FA':'SP'}${String(term.year).slice(2)}/class/${encodeURIComponent(sub)}/${encodeURIComponent(num)}`,label:'Open '+code,hint:'Cornell course page for '+P.term+'. Future term pages may not yet exist.'};
-if(p.domain==='berkeley.edu'){const aliases={'CS':'COMPSCI','BIO ENG':'BIOENG','IND ENG':'INDENG','EL ENG':'ELENG','MEC ENG':'MECENG','CIV ENG':'CIVENG','CHEM ENG':'CHMENG'},subject=aliases[sub]||sub.replaceAll(' ','');const q=new URLSearchParams();q.append('f[]','subject_code:'+subject);q.append('f[]','course_number:'+num);return {url:'https://classes.berkeley.edu/search/class?'+q,label:'Check '+code,hint:'Course-specific Berkeley search. Select '+P.term+' in the host search.'}}
-if(p.domain==='upenn.edu')return {url:'https://courses.upenn.edu/?keyword='+encodeURIComponent(code),label:'Find '+code,hint:'Penn course-code search. Select '+P.term+' in the host search.'}}
-return {url:p.domain==='utexas.edu'?'https://registrar.utexas.edu/schedules':p.domain==='tamu.edu'?'https://howdyportal.tamu.edu/uPortal/p/public-class-search-ui.ctf1/max/render.uP':p.domain==='uh.edu'?'https://saprd.my.uh.edu/psc/saprd/UHM_SITE/HRMS/c/SSR_STUDENT_FL.SSR_CLSRCH_MAIN_FL.GBL?Page=SSR_TERM_STA2_FL':p.catalog,label:'Find class sections',hint:'Choose the host semester and search '+code+' for instructors, times and rooms. Sign-in may be required; future schedules may not be published.'}}
-function courseLookup(r){
- const p=BYHOST[r.v[4]],code=r.v[5].trim().toUpperCase().replace(/^([A-Z &]+?)(\d)/,'$1 $2');
- const catalogs={'utexas.edu':'https://catalog.utexas.edu/search/?P=', 'mines.edu':'https://catalog.mines.edu/search/?P=', 'gatech.edu':'https://catalog.gatech.edu/search/?P=', 'lehigh.edu':'https://catalog.lehigh.edu/search/?P=', 'upenn.edu':'https://catalog.upenn.edu/search/?P=', 'tamu.edu':'https://catalog.tamu.edu/search/?P=', 'wisc.edu':'https://guide.wisc.edu/search/?P=', 'cornell.edu':'https://courses.cornell.edu/search/?P='};
- if(p.domain==='uh.edu'&&/^ACCT\s/.test(code))return {url:'https://www.bauer.uh.edu/departments/accy/undergraduate/bba/course-descriptions.php#:~:text='+encodeURIComponent(code),label:'Course description · '+code,hint:'Official Bauer accounting descriptions. The class schedule is separate and requires a selected semester.'};
- if(catalogs[p.domain])return {url:catalogs[p.domain]+encodeURIComponent(code),label:'Course description · '+code,hint:'Official catalog description and prerequisites. A catalog listing does not confirm a class is offered this semester.'};
- const l=sectionLookup(r);
- return {...l,label:l.label.startsWith('Find class')?'Official course catalog':l.label};
-}
-function hostSectionAnchor(r){const l=sectionLookup(r);return `<a class="coursecheck section-search" href="${escapeHTML(l.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHTML(l.hint)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-13 5h4"/></svg>Class sections · Times &amp; instructors</a><small class="section-search-help">${BYHOST[r.v[4]].domain==='utexas.edu'?'Choose a published semester. UT EID or guest EID required.':BYHOST[r.v[4]].domain==='uh.edu'?'Houston uses a cookie-based class-search session. Select the semester; results cannot be restored from a verified public course link.':'Choose the host semester to see times, rooms and instructors.'}</small>`}
 
-function lookupAnchor(r){const l=courseLookup(r);return `<a class="coursecheck" href="${escapeHTML(l.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHTML(l.hint)}">${escapeHTML(l.label)} <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>${hostSectionAnchor(r)}${BYHOST[r.v[4]].domain==='uh.edu'?'<a class="coursecheck" href="https://uh.simplesyllabus.com/" target="_blank" rel="noopener noreferrer">Official syllabus library</a>':''}`}
-courseAction=function(r){const saved=!!savedEntry(r);return `<div class="courseactions"><button class="savecourse" data-save-course="${r.id}" aria-pressed="${saved}">${saved?'✓ Saved to plan':'+ Add to plan'}</button>${lookupAnchor(r)}</div>`};
+const hostSchedules={
+ 'mines.edu':'https://registrar.mines.edu/course-schedule-availability/',
+ 'gatech.edu':'https://oscar.coda.gatech.edu/',
+ 'kaist.ac.kr':'https://sugang.kaist.ac.kr/',
+ 'lehigh.edu':'https://registrar.lehigh.edu/content/class-search',
+ 'ntu.edu.sg':'https://wish.wis.ntu.edu.sg/webexe/owa/aus_schedule.main',
+ 'tamu.edu':'https://howdyportal.tamu.edu/uPortal/p/public-class-search-ui.ctf1/max/render.uP',
+ 'polyu.edu.hk':'https://estudent.polyu.edu.hk/e-public/subject-search/',
+ 'ufl.edu':'https://one.uf.edu/soc/',
+ 'gla.ac.uk':'https://www.gla.ac.uk/coursecatalogue/search/',
+ 'uh.edu':'https://saprd.my.uh.edu/psc/saprd/UHM_SITE/HRMS/c/SSR_STUDENT_FL.SSR_CLSRCH_MAIN_FL.GBL?Page=SSR_TERM_STA2_FL',
+ 'nd.edu':'https://path.nd.edu/',
+ 'ou.edu':'https://classnav.ou.edu/',
+ 'southampton.ac.uk':'https://www.southampton.ac.uk/studentadmin/curriculum/check-timetable.page',
+ 'utulsa.edu':'https://selfservice.utulsa.edu/Student/Courses',
+ 'wisc.edu':'https://enroll.wisc.edu/'
+};
+function hostCode(r){return String(r.v[5]||'').trim().toUpperCase().replace(/^([A-Z &]+?)(\d)/,'$1 $2').replace(/\s+/g,' ')}
+function berkeleyCourse(sub,num){
+ const alias={'CS':'COMPSCI','BIO ENG':'BIOENG','IND ENG':'INDENG','EL ENG':'ELENG','MEC ENG':'MECENG','CIV ENG':'CIVENG','CHEM ENG':'CHMENG'};
+ const q=new URLSearchParams();q.append('f[]','subject_code:'+(alias[sub]||sub.replaceAll(' ','')));q.append('f[]','course_number:'+num);
+ return 'https://classes.berkeley.edu/search/class?'+q
+}
+function sectionLookup(r){
+ const p=BYHOST[r.v[4]],d=p.domain,code=hostCode(r),t=termInfo(),parts=code.match(/^([A-Z][A-Z &]{0,17}?)\s*([A-Z]?\d+[A-Z]?)$/),sub=parts?.[1].trim(),num=parts?.[2],enc=encodeURIComponent;
+ const season=t?.season,year=t?.year,fall=season==='Fall',yy=String(year).slice(-2);
+ const direct=url=>({url,mode:'direct',hint:'Times and instructors appear when published.'});
+ const portal=(url,hint)=>({url,mode:'portal',hint:hint||'Select the term and enter '+code+' in the host portal.'});
+ if(t&&parts){
+  if(d==='asu.edu')return direct('https://catalog.apps.asu.edu/catalog/classes/classlist?'+new URLSearchParams({subject:sub,catalogNbr:num,searchType:'all',term:'2'+yy+(fall?'7':'1')}));
+  if(d==='cornell.edu')return direct('https://classes.cornell.edu/browse/roster/'+(fall?'FA':'SP')+yy+'/class/'+enc(sub)+'/'+enc(num));
+  if(d==='hkust.edu.hk')return {url:'https://w5.ab.ust.hk/wcq/cgi-bin/'+String(fall?year:year-1).slice(-2)+(fall?'10':'30')+'/subject/'+enc(sub)+'#:~:text='+enc(code),mode:'subject',hint:'Department timetable · find '+code+' if not highlighted.'};
+  if(d==='berkeley.edu'){
+   if(sub==='MATH'&&year===2027&&!fall&&['53','123','128A'].includes(num))return direct('https://math.berkeley.edu/courses/course-offerings/spring-2027#:~:text='+enc(num+' 001 LEC'));
+   return {url:berkeleyCourse(sub,num),mode:'course',hint:'Select '+season+' '+year+' in Berkeley Class Search when published.'}
+  }
+  if(d==='upenn.edu')return {url:'https://courses.upenn.edu/?keyword='+enc(code),mode:'course',hint:'Confirm the semester in Path@Penn.'};
+ }
+ if(t&&d==='utexas.edu')return portal('https://registrar.utexas.edu/schedules/'+yy+(fall?'9':'2'),'UT EID may be required. Look up '+code+' in this semester.');
+ if(d==='utulsa.edu')return portal(hostSchedules[d]);
+ if(d==='gla.ac.uk')return portal(hostSchedules[d],'Check '+code+' in the catalogue. Class times require MyCampus.');
+ if(d==='southampton.ac.uk')return portal(hostSchedules[d],'Sign in to view the module timetable for '+code+'.');
+ return portal(hostSchedules[d]||p.catalog)
+}
+
+/* 100% static syllabus map: loads verified direct PDFs from ./syllabi.json, falling back to official university pages. */
+const DIRECT_SYLLABI={
+ 'berkeley.edu|MATH 53':{url:'https://tbp.studentorg.berkeley.edu/syllabi/1160/download/',term:'Summer 2019'}
+};
+function normalizeSyllabusKey(domain,code){
+ const d=String(domain||'').trim().toLowerCase();
+ const c=String(code||'').trim().toUpperCase().replace(/^([A-Z &]+?)(\d)/,'$1 $2').replace(/\s+/g,' ');
+ return d&&c?d+'|'+c:'';
+}
+function getDirectSyllabus(domain,code){
+ const entry=DIRECT_SYLLABI[normalizeSyllabusKey(domain,code)];
+ if(!entry)return null;
+ if(typeof entry==='string')return /^https?:\/\//i.test(entry)?{url:entry,term:''}:null;
+ if(entry&&typeof entry.url==='string'&&/^https?:\/\//i.test(entry.url))return {url:entry.url,term:String(entry.term||'')};
+ return null;
+}
+function syncSyllabusLinks(){
+ if(typeof document==='undefined')return;
+ document.querySelectorAll('a[data-syllabus-domain][data-syllabus-code]').forEach(a=>{
+  const d=a.dataset.syllabusDomain,c=a.dataset.syllabusCode,hit=getDirectSyllabus(d,c);
+  if(hit){
+   a.href=hit.url;
+   a.dataset.syllabusDirect='1';
+   a.title='Direct syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+c+'.';
+  }
+ });
+}
+if(typeof location!=='undefined'&&/^https?:$/.test(location.protocol)){
+ fetch('./syllabi.json',{cache:'no-cache'}).then(res=>res.ok?res.json():null).then(data=>{
+  const map=data&&typeof data.courses==='object'&&!Array.isArray(data.courses)?data.courses:data;
+  if(!map||typeof map!=='object')return;
+  let changed=false;
+  for(const [rawKey,val] of Object.entries(map)){
+   const bar=rawKey.indexOf('|');
+   if(bar<=0)continue;
+   const key=normalizeSyllabusKey(rawKey.slice(0,bar),rawKey.slice(bar+1));
+   const url=typeof val==='string'?val.trim():(val&&typeof val.url==='string'?val.url.trim():'');
+   if(!key||!/^https?:\/\//i.test(url))continue;
+   DIRECT_SYLLABI[key]={url,term:val&&typeof val==='object'?String(val.term||''):''};
+   changed=true;
+  }
+  if(changed)syncSyllabusLinks();
+ }).catch(()=>{});
+}
+function kfupmCodeInfo(r){
+ const raw=String(r.v[2]||'').trim().replace(/\s+/g,' ');
+ const m=raw.match(/[A-Z]{2,5}\s*\d{3}[A-Z]?/i);
+ const spaced=m?m[0].replace(/^([A-Z]+)\s*(\d)/i,'$1 $2').toUpperCase():raw;
+ const compact=spaced.replace(/\s+/g,'');
+ return {spaced,compact};
+}
+function kfupmSyllabusInfo(r){
+ const {spaced,compact}=kfupmCodeInfo(r);
+ const hit=getDirectSyllabus('kfupm.edu.sa',spaced);
+ if(hit)return {url:hit.url,hint:'Direct KFUPM syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+spaced+'.',direct:true,spaced};
+ const fallback=(typeof HOME_CATALOG!=='undefined'&&HOME_CATALOG[compact]?.source)||r?.catalogAudit?.titles?.[0]?.source||(compact?'https://bulletin.kfupm.edu.sa/course-detail?course_code='+encodeURIComponent(compact):'https://bulletin.kfupm.edu.sa/');
+ return {url:fallback,hint:'Official KFUPM course page & outline for '+spaced+'.',direct:false,spaced};
+}
+function kfupmSyllabusURL(r){return kfupmSyllabusInfo(r).url}
+function courseLookup(r){
+ const p=BYHOST[r.v[4]],code=hostCode(r),hit=getDirectSyllabus(p.domain,code);
+ if(hit)return {url:hit.url,label:'Course syllabus · '+code,hint:'Direct syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+code+'.',domain:p.domain,code,direct:true};
+ const guide=typeof guideFor==='function'?guideFor(r):null;
+ const catalogs={'utexas.edu':'https://catalog.utexas.edu/search/?P=','mines.edu':'https://catalog.mines.edu/search/?P=','gatech.edu':'https://catalog.gatech.edu/search/?P=','lehigh.edu':'https://catalog.lehigh.edu/search/?P=','upenn.edu':'https://catalog.upenn.edu/search/?P=','tamu.edu':'https://catalog.tamu.edu/search/?P=','wisc.edu':'https://guide.wisc.edu/search/?P=','cornell.edu':'https://courses.cornell.edu/search/?P='};
+ let fallback='',hint='Official syllabus & course page for '+code+' on '+p.domain+'.';
+ if(p.domain==='uh.edu'){
+  fallback=/^ACCT\s/.test(code)?'https://www.bauer.uh.edu/departments/accy/undergraduate/bba/course-descriptions.php#:~:text='+encodeURIComponent(code):'https://uh.simplesyllabus.com/';
+  hint='Official University of Houston syllabus library for '+code+'.';
+ }else if(p.domain==='hkust.edu.hk'){
+  const m=code.match(/^([A-Z]+)/),now=new Date(),ay=now.getMonth()>=6?now.getFullYear():now.getFullYear()-1,ayStr=ay+'-'+String((ay+1)%100).padStart(2,'0');
+  fallback=m?'https://prog-crs.hkust.edu.hk/ugcourse/'+ayStr+'/'+encodeURIComponent(m[1]):p.catalog;
+  hint='Official HKUST course catalog & syllabus outline for '+code+'.';
+ }else if(guide?.source){
+  fallback=guide.source;
+ }else if(catalogs[p.domain]){
+  fallback=catalogs[p.domain]+encodeURIComponent(code);
+ }else if(p.domain==='berkeley.edu'){
+  const parts=code.match(/^([A-Z][A-Z &]{0,17}?)\s*([A-Z]?\d+[A-Z]?)$/);
+  fallback=parts?berkeleyCourse(parts[1].trim(),parts[2]):p.catalog;
+ }else{
+  const l=sectionLookup(r);
+  fallback=l.url;hint=l.hint;
+ }
+ return {url:fallback,label:'Course syllabus · '+code,hint,domain:p.domain,code,direct:false};
+}
+
+function hostSectionAnchor(r){
+ const l=sectionLookup(r),term=termInfo(),stamp=term?term.season+' '+term.year:P.term;
+ const extra=BYHOST[r.v[4]].domain==='berkeley.edu'&&hostCode(r)==='MATH 53'&&stamp==='Spring 2027'?'<details class="host-brief"><summary>2 published lectures</summary><p>001 · Tue/Thu 2:00–3:29 PM · Suncica Canic</p><p>002 · Mon/Wed/Fri 1:00–1:59 PM · Ko Woon Ohm</p><small>Undergrad Academic Bldg 100 · Berkeley local time. Check the schedule for changes.</small></details>':'';
+ const label=({direct:'Class sections',course:'Course schedule',subject:'Department schedule',portal:'Host schedule'})[l.mode];
+ const icon='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 11h18m-13 5h4"/></svg>';
+ return '<a class="coursecheck section-search" target="_blank" rel="noopener noreferrer" href="'+escapeHTML(l.url)+'" title="'+escapeHTML(l.hint)+'" aria-label="'+escapeHTML(label+' for '+hostCode(r)+' · '+stamp+' · '+l.hint)+'">'+icon+escapeHTML(label+' · '+stamp)+'</a><small class="section-search-help">'+escapeHTML(l.hint)+'</small>'+extra
+}
+
+function lookupAnchor(r){const l=courseLookup(r);return `<a class="coursecheck" href="${escapeHTML(l.url)}" data-syllabus-domain="${escapeHTML(l.domain||'')}" data-syllabus-code="${escapeHTML(l.code||'')}"${l.direct?' data-syllabus-direct="1"':''} target="_blank" rel="noopener noreferrer" title="${escapeHTML(l.hint)}">${escapeHTML(l.label)} <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>${hostSectionAnchor(r)}`}
+courseAction=function(r,includeLinks=true){const saved=!!savedEntry(r);return `<div class="courseactions"><button class="savecourse" data-save-course="${r.id}" aria-pressed="${saved}">${saved?'✓ Saved to plan':'+ Add to plan'}</button>${includeLinks?lookupAnchor(r):''}</div>`};
 function scheduleSettings(){const k=planKey();P.scheduleSettings??={};P.scheduleSettings[k]??={startDate:'',endDate:'',timezone:HOSTSTYLE[BYHOST[P.host].domain][2]};if(!P.scheduleSettings[k].timezone)P.scheduleSettings[k].timezone=HOSTSTYLE[BYHOST[P.host].domain][2];return P.scheduleSettings[k]}
-function enhancePlanSchedule(){renderTermOptions();$('planitems').querySelectorAll('.planitem').forEach((card)=>{const remove=card.querySelector('[data-remove-plan]'),key=remove?.dataset.removePlan,e=entries().find(x=>x.key===key);if(!e)return;const r=RECORDS[key],link=card.querySelector('.planitemlinks a');if(link){const l=courseLookup(r);link.href=l.url;link.innerHTML=escapeHTML(l.label)+' <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg>';link.title=l.hint}card.insertAdjacentHTML('beforeend',`<button class="scheduleplanbutton" data-edit-meetings="${escapeHTML(key)}">${e.meetings?.length?'Edit class times':'＋ Add class times'} ${e.enrolled?'<span class="scheduledlabel">Registered by you</span>':''}</button>`)});if(!$('scheduleoverviewbutton'))$('registrationaction').insertAdjacentHTML('beforeend','<button id="scheduleoverviewbutton" class="btn scheduleoverviewbtn" data-view-timetable>View my weekly timetable →</button>');renderSchedule()}
+function enhancePlanSchedule(){renderTermOptions();$('planitems').querySelectorAll('.planitem').forEach((card)=>{const remove=card.querySelector('[data-remove-plan]'),key=remove?.dataset.removePlan,e=entries().find(x=>x.key===key);if(!e)return;const r=RECORDS[key],link=card.querySelector('.planitemlinks a');if(link){const l=courseLookup(r);link.href=l.url;link.dataset.syllabusDomain=l.domain||'';link.dataset.syllabusCode=l.code||'';if(l.direct)link.dataset.syllabusDirect='1';else delete link.dataset.syllabusDirect;link.innerHTML=escapeHTML(l.label)+' <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg>';link.title=l.hint}card.insertAdjacentHTML('beforeend',`<button class="scheduleplanbutton" data-edit-meetings="${escapeHTML(key)}">${e.meetings?.length?'Edit class times':'＋ Add class times'} ${e.enrolled?'<span class="scheduledlabel">Registered by you</span>':''}</button>`)});if(!$('scheduleoverviewbutton'))$('registrationaction').insertAdjacentHTML('beforeend','<button id="scheduleoverviewbutton" class="btn scheduleoverviewbtn" data-view-timetable>View my weekly timetable →</button>');renderSchedule()}
 const originalPlannerRender=renderPlanner;renderPlanner=function(){originalPlannerRender();if(scheduleReady)enhancePlanSchedule()};
 function currentScheduleEvents(registeredOnly=$('registeredonly').checked){const events=[],settings=scheduleSettings();for(const e of entries()){if(registeredOnly&&!e.enrolled)continue;const r=RECORDS[e.key];(e.meetings||[]).forEach((m,index)=>m.days.forEach(day=>events.push({key:e.key,meeting:index,day,start:minutes(m.start),end:minutes(m.end),timeStart:m.start,timeEnd:m.end,location:meetingLocation(m),meetingId:m.id,first:m.startDate||settings.startDate,last:m.endDate||settings.endDate,section:e.section||'',record:r,enrolled:!!e.enrolled,color:collegeStyle(r.sheet)})))}return events}
 function datesOverlap(a,b){return (!a.last||!b.first||a.last>=b.first)&&(!b.last||!a.first||b.last>=a.first)}
@@ -1178,7 +1327,7 @@ $('newplanforcourse').onclick=()=>{const id=pendingPlanCourse,r=R[id];if(!r)retu
 $('planblockdialog').addEventListener('close',()=>{$('newplanforcourse').hidden=true;pendingPlanCourse=null});
 // Capture prevents legacy change listeners from leaving hidden host/term keys active.
 $('planhost').addEventListener('change',e=>{e.stopImmediatePropagation();changeWorkspaceContext(e.target.value,P.term)},true);
-$('planterm').addEventListener('change',e=>{e.stopImmediatePropagation();changeWorkspaceContext(P.host,e.target.value)},true);
+$('planterm').addEventListener('change',e=>{e.stopImmediatePropagation();selectExchangeTerm(e.target.value)},true);
 $('newPlan').onclick=()=>{newWorkspace();toast('New empty plan ready. Choose any university or major.')};
 $('duplicatePlan').onclick=duplicateWorkspace;$('resetPlan').onclick=resetWorkspace;$('undoPlanReset').onclick=undoWorkspaceReset;
 $('savePlan').onclick=()=>{activeWorkspace().name=$('planname').value.trim().slice(0,70)||'My plan';persist();refreshWorkspace();toast(persistOK?'Plan saved on this device. Download all plans for a portable backup.':'Device storage unavailable. Download all plans to keep your work.')};
@@ -1539,12 +1688,13 @@ function auditCourseRecord(r){
 R.forEach(auditCourseRecord);
 for(const [code,item] of Object.entries(HOME_CATALOG))if(VERIFIED_COURSE_TITLES[code])item.title=VERIFIED_COURSE_TITLES[code].title;
 function courseAuditHTML(r){
-  const a=r.catalogAudit;if(!a)return '';
-  if(a.verified)return `<a class="catalog-reference" href="${escapeHTML(a.titles[0].source)}" target="_blank" rel="noopener noreferrer">KFUPM catalog <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>`;
-  return `<span class="catalog-review">${a.missingNumber?'Incomplete source record':'Catalog verification needed'}</span>`;
+  const a=r.catalogAudit,code=String(r.v[2]||'').trim(),info=kfupmSyllabusInfo(r);
+  const syllabusLink=code?`<a class="catalog-reference" href="${escapeHTML(info.url)}" data-syllabus-domain="kfupm.edu.sa" data-syllabus-code="${escapeHTML(info.spaced)}"${info.direct?' data-syllabus-direct="1"':''} target="_blank" rel="noopener noreferrer" title="${escapeHTML(info.hint)}">KFUPM syllabus <svg class="external-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M7 7h10v10"/></svg></a>`:'';
+  if(!a||a.verified)return syllabusLink;
+  return syllabusLink+`<span class="catalog-review">${a.missingNumber?'Incomplete source record':'Catalog verification needed'}</span>`;
 }
 const titleBeforeCatalogAudit=courseTitleLink;
-courseTitleLink=function(r,host=false){return titleBeforeCatalogAudit(r,host)+(host?'':courseAuditHTML(r))};
+courseTitleLink=function(r,host=false){return titleBeforeCatalogAudit(r,host)+(host?'<div class="host-course-links">'+lookupAnchor(r)+'</div>':courseAuditHTML(r))};
 const renderBeforeCatalogAudit=render;
 render=function(){
   renderBeforeCatalogAudit();
