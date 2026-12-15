@@ -572,87 +572,7 @@ details.host-brief[open]>small{display:block;margin:4px 0 0!important;font-size:
 html[data-theme=dark] .plannerhint select.quickterm-select{background:#1c231f!important;color:var(--green)!important;border-color:#5a675b!important}
 html[data-theme=dark] .plannerhint select.quickterm-select:hover{border-color:var(--gold)!important}
 @media(max-width:767px){.host-course-links .coursecheck,details.host-brief>summary{min-height:36px;font-size:13px}.host-course-links .section-search-help{font-size:12px}.plannerhint select.quickterm-select{height:36px;font-size:14px;padding:0 26px 0 10px}.plannerhint-tail{flex-basis:100%}}
-</style>
-<style id="phone-layout">
-@media screen and (max-width:1024px){
- #collegechips{display:flex;flex-wrap:wrap;gap:6px;width:100%;margin:0;padding:0 0 12px;overflow:visible}
- #collegechips .chip{min-width:0;white-space:normal;height:auto;min-height:40px;line-height:1.35}
- .scheduletoolbar .scheduleexports{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:8px;margin:0}
- .scheduleexports .btn{width:100%;min-width:0;min-height:44px;height:auto;white-space:normal;line-height:1.4;padding:8px;font-size:12px}
- .schedulepreferences>*{min-width:0}
- .schedulepreferences :is(select,input){width:100%;min-width:0;max-width:100%;box-sizing:border-box}
- .filterdock{position:static}
-}
-@media screen and (max-width:767px){
- html{-webkit-text-size-adjust:100%;scroll-padding-top:108px}
- .navbar .navinner{padding:8px 0 0!important;gap:4px}
- .navinner nav{display:grid;grid-template-columns:1fr 1.18fr 1fr 1fr}
- .navinner nav a{display:flex;align-items:center;justify-content:center;white-space:normal;line-height:1.2;font-size:clamp(10px,2.8vw,12px)!important;padding:6px 2px!important}
- .heroactions{gap:8px}
- .heroactions .textlink{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-size:12px}
- .heroactions .btn.primary{flex:auto;font-size:12px}
- .heroactions .guide-cta{flex-basis:100%}
- #kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible;padding:0}
- #kpis .kpi{min-width:0;width:100%;padding:12px 2px;height:auto}
- #kpis .kpilabel{font-size:clamp(8px,2.35vw,11px);letter-spacing:.3px}
- #kpis .kpi strong{font-size:27px}
- #collegechips,.degree-requirement-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
- #collegechips .chip:first-child,.degree-requirement-filters .chip:first-child{grid-column:1/-1}
- #collegechips .chip,.degree-requirement-filters .chip{width:100%;padding:7px 4px;min-height:42px;font-size:11px}
- .coursecard .mobiledecision{flex-flow:row wrap!important;align-items:center!important}
- .coursecard .coursepath .hostidentity{width:100%;flex-wrap:wrap}
- .coursepath .hostidentity>span:last-child{flex:1 1 120px;overflow-wrap:normal}
- .coursecard .savecourse{min-height:44px}
- .page-jump{bottom:calc(12px + env(safe-area-inset-bottom,0px));right:8px}
- .scheduletoolbar{display:grid;grid-template-columns:minmax(0,1fr);padding:14px;gap:10px}
- .scheduletoolbar .segmented{display:flex;width:100%;box-sizing:border-box}
- .scheduletoolbar .segmented button{flex:1;min-height:40px;font-size:13px}
- .scheduletoolbar .registeredonly{min-height:36px;font-size:12px}
- .scheduletoolbar .scheduleexports{grid-template-columns:repeat(2,minmax(0,1fr))}
- .schedulemore .schedulepreferences{display:grid;grid-template-columns:minmax(0,1fr);padding:14px}
- .schedulepreferences>*{grid-column:1!important}
- .schedulepanel #weeklygrid,.schedulepanel #scheduleagenda{display:none!important}
- .schedulepanel:not([data-view=agenda]) #weeklygrid:not([hidden]){display:block!important;overflow-x:auto;padding:12px}
- #weeklygrid>.weekhead,#weeklygrid>.weekbody{min-width:calc(48px + var(--daycount,7)*92px)}
- .schedulepanel[data-view=agenda] #scheduleagenda:not([hidden]){display:block!important}
- main select,dialog select,main input:not([type=checkbox]):not([type=radio]),dialog input:not([type=checkbox]):not([type=radio]){font-size:16px!important}
- main h2[tabindex="-1"]:focus{outline:none}
-}
-@media screen and (max-width:767px){
- .meetingcreditfields,.meetingdates,.meetingfooter{display:grid;grid-template-columns:minmax(0,1fr)!important;gap:12px}
- .meetingcreditfields>*,.meetingdates>*,.meetingfields>*,.meetingfields>label:last-child{min-width:0;grid-column:1/-1!important}
- .meetingcreditfields label,.meetingdates label{display:grid;gap:6px;font-size:12px}
- .meetingdates input,.meetingcreditfields input{width:100%;min-width:0;max-width:100%;box-sizing:border-box}
- .meetingfooter{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px;position:static}
- .meetingfooter .btn{white-space:normal;min-height:44px}
- .meetingfooter [type=submit]{grid-column:1/-1}
- .plan-tabs .plan-tab-shell{width:100%;max-width:100%;min-width:0}
- .plan-tab-shell .plan-tab{flex:1;min-width:0;max-width:none}
- .plan-tab-copy :is(b,strong,small,span){white-space:normal;overflow-wrap:anywhere}
- .heroactions .textlink{width:100%;border:1px solid var(--line);border-radius:8px}
- .navbar .navinner nav a{font-size:clamp(10px,2.85vw,12px)!important}
- .kpis .kpi .kpilabel{white-space:normal}
- .coursecard .hostidentity>span:last-child{min-width:0}
-}
-@media screen and (max-width:767px){
- .plannerprofile>label,.campus-picker>label,.filters label:not(.searchlabel){display:flex;flex-direction:column;min-width:0;gap:7px}
- .plannerprofile select,.campus-picker select,.filters select{width:100%;max-width:100%;min-width:0;box-sizing:border-box;text-overflow:ellipsis}
- .rankrow .hostidentity{flex-wrap:wrap;row-gap:5px}
- .rankrow .hostidentity>span:last-child{flex:1 1 94px}
- .creditdashboard{min-width:0;max-width:100%}
- .creditdashboard>*{min-width:0;max-width:100%}
-}
-@media screen and (max-width:767px){
- .plannerprofile>label,.campus-picker>label{overflow:clip;padding:2px}
- .plannerprofile select,.campus-picker select{overflow:hidden;contain:inline-size}
- .creditbrand{flex-wrap:wrap}
-}
-@media screen and (max-width:380px){
- .creditdashboard{grid-template-columns:minmax(0,1fr)!important}
- .creditdashboard>.credittile{grid-column:1!important}
-}
-</style>
-</head>
+</style></head>
 <body><a class="skip" href="#explorer">Skip to course explorer</a>
 <header class="navbar"><div class="navinner"><a class="studio" href="#home" aria-label="عبدالرحمن عجيبي — Ajeebi Platform"><img class="ownerlogo" id="kfupmlogo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjI4IDI1IDcyIDExMCI+PGcgZmlsbD0iIzBCNEIzQiI+PHBvbHlnb24gcG9pbnRzPSI4MSw4NSA4Miw3MiA4Myw2OSA4NSw2OSA4Nyw3MSA4Nyw3OCA4Niw4NCA4NSw4OSA4Miw4OSA4MSw4OCIvPjxwb2x5Z29uIHBvaW50cz0iNDgsMzMgNTksMzEgNjAsMzEgNjAsNTggNTgsNTkgNTMsNjAgNTIsNjAgNTEsNTkgNTAsNTUgNDksNDcgNDgsMzYiLz48cG9seWdvbiBwb2ludHM9IjY4LDMxIDcwLDMxIDgwLDMzIDgwLDM5IDc5LDQ5IDc4LDU2IDc3LDYwIDc1LDYwIDcwLDU5IDY4LDU4Ii8+PHBvbHlnb24gcG9pbnRzPSI4Myw2MSA4NSw0NiA4NiwzOSA4NywzNiA5Myw0MCA5Myw0NiA5MCw2MCA4OSw2NCA4OCw2NSA4NSw2MyIvPjxwb2x5Z29uIHBvaW50cz0iNTIsNjYgNjEsNjYgNjEsODYgNTcsODcgNTQsODcgNTMsODYgNTIsODEiLz48cG9seWdvbiBwb2ludHM9IjM1LDQwIDQxLDM2IDQyLDM4IDQzLDQ0IDQ1LDYxIDQzLDYzIDQwLDY1IDM5LDY0IDM2LDUwIDM1LDQ1Ii8+PHBvbHlnb24gcG9pbnRzPSI0NiwxMTcgNDgsMTE3IDQ5LDExOCA0OSwxMzAgNDgsMTMxIDQ2LDEzMSIvPjxwb2x5Z29uIHBvaW50cz0iNTQsMTE3IDU5LDExNiA2MCwxMTYgNjEsMTE3IDYxLDEzMCA2MCwxMzEgNTQsMTMxIi8+PHBvbHlnb24gcG9pbnRzPSI1Myw5NCA1NCw5MyA2MSw5MyA2MSwxMTAgNTksMTExIDU0LDExMSA1Myw5NyIvPjxwb2x5Z29uIHBvaW50cz0iNjcsOTMgNzQsOTMgNzUsOTQgNzUsMTAxIDc0LDExMSA2OCwxMTEgNjcsMTEwIi8+PHBvbHlnb24gcG9pbnRzPSI2Nyw3NyA2OCw2NSA3Niw2NiA3Niw4MyA3NSw4NyA3MSw4NyA2Nyw4NiIvPjxwb2x5Z29uIHBvaW50cz0iNDEsNzEgNDMsNjkgNDYsNjkgNDcsODMgNDcsODggNDYsODkgNDMsODkgNDEsNzciLz48cG9seWdvbiBwb2ludHM9IjQ0LDk2IDQ1LDk1IDQ3LDk0IDQ4LDk2IDQ4LDExMSA0NywxMTIgNDYsMTEyIDQ1LDExMSA0NCwxMDIiLz48cG9seWdvbiBwb2ludHM9IjY3LDExNyA2OCwxMTYgNjksMTE2IDc0LDExNyA3NCwxMzEgNjgsMTMxIDY3LDEzMCIvPjxwb2x5Z29uIHBvaW50cz0iODAsOTggODEsOTUgODMsOTUgODQsOTYgODQsMTAzIDgzLDExMSA4MiwxMTIgODEsMTEyIDgwLDExMSIvPjxwb2x5Z29uIHBvaW50cz0iODAsMTE3IDgyLDExNyA4MiwxMzEgODAsMTMxIi8+PC9nPjwvc3ZnPg==" alt="KFUPM emblem" width="34" height="40"><span class="ownerbrand"><b>Ajeebi <span>Platform</span><i class="brand-period" aria-hidden="true"></i></b></span></a><nav aria-label="Main navigation"><a href="#explorer" class="active">Find courses</a><a href="#planner">My course plan</a><a href="#destinations">Universities</a><a href="#timetable">Timetable</a></nav><div class="header-actions"><button id="themeToggle" class="theme-toggle" aria-label="Switch color theme"></button><button id="themeAuto" class="theme-auto" title="Follow local time">Auto</button><div class="navplanwrap"><button class="navplan" id="navplan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4m8-4v4M4 10h16m-12 5 2 2 5-5" stroke-linecap="round" stroke-linejoin="round"/></svg>My plan <span id="navplancount">0</span></button><div id="planpreview" class="planpreview" role="region" aria-label="My selected courses" hidden></div></div></div></div></header>
 <main id="home"><div class="breadcrumb"><span>Ajeebi Platform <span aria-hidden="true"> / </span> Exchange analytics</span><span class="sourcepill"><i></i> Workbook-powered insights</span></div>
@@ -1104,7 +1024,8 @@ function kfupmSyllabusInfo(r){
  const {spaced,compact}=kfupmCodeInfo(r);
  const hit=getDirectSyllabus('kfupm.edu.sa',spaced);
  if(hit)return {url:hit.url,hint:'Direct KFUPM syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+spaced+'.',direct:true,spaced};
- const fallback=(typeof HOME_CATALOG!=='undefined'&&HOME_CATALOG[compact]?.source)||r?.catalogAudit?.titles?.[0]?.source||(compact?'https://bulletin.kfupm.edu.sa/course-detail?course_code='+encodeURIComponent(compact):'https://bulletin.kfupm.edu.sa/');
+ let homeSrc='';try{homeSrc=HOME_CATALOG[compact]?.source||'';}catch{}
+ const fallback=homeSrc||r?.catalogAudit?.titles?.[0]?.source||(compact?'https://bulletin.kfupm.edu.sa/course-detail?course_code='+encodeURIComponent(compact):'https://bulletin.kfupm.edu.sa/');
  return {url:fallback,hint:'Official KFUPM course page & outline for '+spaced+'.',direct:false,spaced};
 }
 function kfupmSyllabusURL(r){return kfupmSyllabusInfo(r).url}
@@ -1117,7 +1038,7 @@ function cleanCatalogCode(code,domain){
 function courseLookup(r){
  const p=BYHOST[r.v[4]],code=hostCode(r),hit=getDirectSyllabus(p.domain,code);
  if(hit)return {url:hit.url,label:'Course syllabus · '+code,hint:'Direct syllabus PDF'+(hit.term?' ('+hit.term+')':'')+' for '+code+'.',domain:p.domain,code,direct:true};
- const guide=typeof guideFor==='function'?guideFor(r):null;
+ let guide=null;try{guide=typeof guideFor==='function'?guideFor(r):null;}catch{}
  const qCode=cleanCatalogCode(code,p.domain);
  const catalogs={'utexas.edu':'https://catalog.utexas.edu/search/?P=','mines.edu':'https://catalog.mines.edu/search/?P=','gatech.edu':'https://catalog.gatech.edu/search/?P=','lehigh.edu':'https://catalog.lehigh.edu/search/?P=','upenn.edu':'https://catalog.upenn.edu/search/?P=','tamu.edu':'https://catalog.tamu.edu/search/?P=','wisc.edu':'https://guide.wisc.edu/search/?P=','cornell.edu':'https://courses.cornell.edu/search_advanced.php?cat_oid=60&search_term='};
  let fallback='',hint='Official syllabus & course page for '+code+' on '+p.domain+'.';
